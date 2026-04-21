@@ -2,8 +2,7 @@
 
 ## about me
 
-I'm a first year Embedded Systems master's student who loves discovering and learning new things.
-In my free time I like to read a good book.
+I'm a first year student mastering in Embedded Systems. I like exploring everything from computer architecture to machine learning.
 
 - Currently building: **a UNIX Shell from scratch in C**
 - Currently learning: **C**
